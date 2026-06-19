@@ -1,0 +1,1 @@
+document.write("กูนี้แหละราชาjjs");
